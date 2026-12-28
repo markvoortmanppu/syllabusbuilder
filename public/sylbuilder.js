@@ -314,6 +314,14 @@
         return new Date(2026, 9, 26);
       }
     }
+    else if (info.Semester === "Spring 2027") {
+      if (info.CourseType === "15 Week" || info.CourseType === "Term I" || info.CourseType === "Evening Term I") {
+        return new Date(2027, 0, 18);
+      }
+      if (info.CourseType === "Term II" || info.CourseType === "Evening Term II") {
+        return new Date(2027, 2, 15);
+      }
+    }
     return null;
   }
   
